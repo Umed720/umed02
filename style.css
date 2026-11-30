@@ -1,0 +1,1070 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.konteyner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sarlavha {
+  padding: 20px 0;
+  background-color: #faf9f6;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sarlavha .konteyner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo_1{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo_2 {
+  width: 24px;
+  height: 24px;
+}
+
+.logo_3 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #1a1a1a;
+}
+
+.menui_glavniy{
+  display: flex;
+  gap: 30px;
+}
+
+.menui_glavniy a {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.menui_glavniy a.home {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.tugmahoi_menyu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sabad_icon {
+  width: 20px;
+  height: 20px;
+}
+
+.tugmai_1 {
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 10px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.qismi_asosi {
+  background-color: #faf9f6;
+  padding: 80px 0;
+}
+
+.qismi_asosi_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.matni_chap {
+  flex: 1;
+  max-width: 500px;
+}
+
+.khati_judokunanda {
+  width: 60px;
+  height: 2px;
+  background-color: #1a1a1a;
+  margin-bottom: 30px;
+}
+
+.unvoni_asosi {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.matni_tavsifi {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.tugmahoi_asosi {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.tugmai_1 {
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.tugmai_2 {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.rasmi_rost {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rasmi_asosi {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.omori_umumi {
+  background-color: #faf9f6;
+  padding: 40px 0 80px 0;
+}
+
+.omor_flex {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.r {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.number{
+  font-size: 40px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.harfi_zard {
+  color: #f5a623;
+}
+
+.nom {
+  font-size: 14px;
+  color: #666;
+}
+.qismi_darborai_mo {
+  background-color: #faf9f6;
+  padding: 80px 0;
+}
+
+.sarlavhai_darborai_mo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+  gap: 40px;
+}
+
+.matni_darborai_mo {
+  max-width: 550px;
+}
+
+.sarlavhai_khurd {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.tavsifi_asosi {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.tugmahoi_darborai_mo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.tugmai_zarinni {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tugmai_shaffof {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 20px;
+  white-space: nowrap;
+}
+
+.shabakai_tasvirho {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.sutuni_chap {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.rasmi_kalon_chap {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.rasmhoi_khurd {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.rasmi_khurd {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.sutuni_rost {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.rasmi_kalon_rost {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.matni_tah_rasm {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.tavsifi_hurdi {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.fehrasti_alomat {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fehrasti_alomat li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.icon_check {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.natijahoi_komkori {
+  background-color: #faf9f6;
+  padding: 80px 0;
+}
+
+.natijaho_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.qismi_matin {
+  flex: 1;
+  max-width: 550px;
+}
+
+.sarlavhai_khurd {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+.shabakai_raqamho {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.karti_raqam {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon_raqam {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.matni_raqam {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.raqami_asosi {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.tavsifi_raqam {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.tugmai_1 {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.qismi_rasm {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rasmi_natija {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.qismi_video {
+  background-color: #fcebd1;
+  padding: 100px 0;
+}
+
+.sarlavhai_markazi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+}
+
+.matni_khurd {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi_video {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+
+.tugmahoi_video {
+  display: flex;
+  gap: 15px;
+}
+
+.tugmai_siyoh,
+.tugmai_safed {
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.tugmai_siyoh {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.tugmai_safed {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.tugmai_siyoh:hover,
+.tugmai_safed:hover {
+  opacity: 0.8;
+}
+
+.bloki_video {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto 60px auto;
+}
+
+.rasmi_kaloni_video {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  display: block;
+  object-fit: cover;
+}
+
+.tugmai_bozi {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #ffffff;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.tugmai_bozi:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.icon_bozi {
+  width: 30px;
+  height: 30px;
+  margin-left: 5px;
+}
+
+.matni_du_sutuna {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sutuni_chap,
+.sutuni_rost {
+  flex: 1;
+}
+
+.unvoni_sutun {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.tavsifi_sutun {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+.qismi_kumak {
+  background-color: #faf9f6;
+  padding: 80px 0;
+}
+
+.sarlavhai_qism {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+.matni_sarlavha {
+  max-width: 550px;
+}
+
+.sarlavhai_khurd {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi_kumak {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.tugmai_zarinni {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.shabakai_kartaho {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 40px;
+}
+
+.karti_kumak {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.davrai_icon {
+  width: 70px;
+  height: 70px;
+  background-color: #fef4e6;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.icon_kumak {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.unvoni_kart {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.tavsifi_kart {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  max-width: 300px;
+}qismi_shahodat {
+  background-color: #faf9f6;
+  padding: 100px 0;
+}
+
+.shahodat_flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.qismi_rasm_shahodat {
+  flex: 1;
+  position: relative;
+  max-width: 500px;
+}
+
+.rasmi_shahodat {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.karti_shahodat {
+  position: absolute;
+  bottom: -30px;
+  right: -40px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  z-index: 2;
+}
+
+.matni_shahodat {
+  font-size: 15px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.nomi_shahod {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+.holati_shahod {
+  font-size: 13px;
+  color: #888;
+}
+
+.qismi_maton_shahodat {
+  flex: 1;
+  max-width: 500px;
+  padding-left: 20px;
+}
+
+.sarlavhai_khurd {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.tavsifi_asosi {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.fehrasti_alomat {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.fehrasti_alomat li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.icon_check {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.tugmai_zarinni {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.tugmai_zarinni:hover {
+  opacity: 0.8;
+}
+.qismi_khabarho {
+  background-color: #faf9f6;
+  padding: 80px 0;
+}
+
+.sarlavhai_khabarho_markazi {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sarlavhai_khurd {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #f5a623;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.unvoni_asosi {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.shabakai_khabarho {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto 60px auto;
+}
+
+.karti_khabar {
+  display: flex;
+  flex-direction: column;
+}
+
+.rasmi_khabar {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.matni_khabar {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  margin: -60px 20px 0 20px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.malumoti_khabar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.toifa_khabar,
+.sanai_khabar {
+  font-size: 13px;
+  color: #888;
+}
+
+.unvoni_khabar {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  flex: 1;
+}
+
+.link_khabar {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.link_khabar:hover {
+  color: #f5a623;
+}
+
+.tugmahoi_markazi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.tugmai_zarinni {
+  display: inline-block;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.tugmai_zarinni:hover {
+  opacity: 0.8;
+}
+
+.tugmai_shaffof {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 20px;
+  transition: color 0.3s ease;
+}
+
+.tugmai_shaffof:hover {
+  color: #f5a623;
+}
+.poyi_sahifa {
+  background-color: #faf9f6;
+  padding: 80px 0 30px;
+  font-family: 'Inter', sans-serif;
+  color: #1a1a1a;
+  border-top: 1px solid #e0e0e0;
+}
+
+.boloi_poyi {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.brend_poyi {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.link_logo_poyi {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.icon_logo_poyi {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.matni_logo_poyi {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.tavsifi_poyi {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.linkhoi_poyi {
+  display: flex;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.sutuni_poyi {
+  min-width: 120px;
+}
+
+.sarlavhai_sutun_poyi {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+}
+
+.fehrasti_poyi {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fehrasti_poyi li {
+  margin-bottom: 15px;
+}
+
+.fehrasti_poyi a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #666;
+  transition: color 0.3s ease;
+}
+
+.fehrasti_poyi a:hover {
+  color: #f5a623;
+}
+
+.qutti_zarinni_poyi {
+  background-color: #f5a623;
+  padding: 40px 30px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+}
+
+.sarlavhai_qutti {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+}
+
+.tugmahoi_qutti {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tugmai_siyoh_poyi,
+.tugmai_safed_poyi {
+  display: block;
+  text-align: center;
+  padding: 14px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: opacity 0.3s ease;
+}
+
+.tugmai_siyoh_poyi {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.tugmai_safed_poyi {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.tugmai_siyoh_poyi:hover,
+.tugmai_safed_poyi:hover {
+  opacity: 0.8;
+}
+
+.tahai_poyi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 30px;
+  border-top: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.matni_huquq {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+.iconhoi_ijtimoi {
+  display: flex;
+  gap: 15px;
+}
+
+.icon_ijtimoi {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.icon_ijtimoi:hover {
+  transform: translateY(-3px);
+}
